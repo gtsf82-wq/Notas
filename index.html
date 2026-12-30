@@ -60,7 +60,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .cv .rb{position:absolute;left:7%;bottom:-17px;width:6.5%;height:36px;background:linear-gradient(90deg,#0003,#0000 30%,#0000 70%,#0003),var(--f);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
 .cv .cb{position:absolute;inset:0;border-radius:4px var(--r) var(--r) 4px;overflow:hidden;background:var(--grain),linear-gradient(108deg,#fff0 30%,#ffffff14 55%,#fff0 80%),var(--c);box-shadow:inset 0 0 0 1px #0003,inset -2px -2px 3px #0004,inset 1px 1px 1px #ffffff2e}
 .cv .cb::before{content:"";position:absolute;inset:0 auto 0 0;width:19%;background:linear-gradient(90deg,#0007 0,#ffffff14 45%,#0000 70%,#0006 82%,#ffffff1f 90%,#fff0)}
-.cv .el{position:absolute;right:17%;top:-.3%;bottom:-.3%;width:5.4%;background:linear-gradient(90deg,#0000 74%,#0005 78%) 0 0/25% 100%,linear-gradient(90deg,#0004,#0000 28%,#0000 68%,#0005),var(--f);box-shadow:0 0 4px 1px #0008}
+.cv .el{position:absolute;right:17%;top:-.3%;bottom:-.3%;width:5.4%;background:linear-gradient(90deg,#0000 74%,#0005 78%) 0 0/25% 100%,linear-gradient(90deg,#0004,#0000 28%,#0000 68%,#0005),var(--e);box-shadow:0 0 4px 1px #0008}
 .cv em{position:absolute;left:24%;right:26%;bottom:7%;font-style:normal;font-weight:600;font-size:clamp(12px,9.2cqw,26px);line-height:1.18;color:var(--t);text-shadow:0 1px 0 #0003;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;text-align:left}
 .cv.pdf img{position:absolute;left:23%;top:8%;width:52%;height:46%;object-fit:cover;object-position:top;background:#fff;border-radius:2px;box-shadow:0 1px 3px #0006}
 .bk:hover .cb,.bk:focus-visible .cb{filter:brightness(1.08)}
@@ -114,9 +114,9 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .wd.on{background:var(--hov);color:var(--blue)}
 .seg{display:flex;flex:none;gap:2px;margin-right:6px}.seg button{min-height:40px;min-width:44px;padding:0 11px;border-radius:10px;font-size:14px;font-weight:500;display:grid;place-items:center;white-space:nowrap}.seg button.on{background:var(--hov);color:var(--blue);font-weight:600}
 .sep{width:1px;height:26px;background:var(--line);flex:none;margin:0 6px}
-#opts label.cc{position:relative;width:40px;height:44px;display:grid;place-items:center;flex:none}
-#opts label.cc i{width:26px;height:26px;border-radius:50%;background:conic-gradient(#e33,#ec3,#3b5,#3bd,#46e,#c3c,#e33)}
-#opts label.cc input{position:absolute;inset:0;opacity:0;height:100%;padding:0}
+label.cc{position:relative;width:40px;height:44px;display:grid;place-items:center;flex:none}
+label.cc i{width:26px;height:26px;border-radius:50%;background:conic-gradient(#e33,#ec3,#3b5,#3bd,#46e,#c3c,#e33)}
+label.cc input{position:absolute;inset:0;opacity:0;height:100%;padding:0}
 #opts p{font-size:14px;color:var(--mut);white-space:nowrap}
 #wrap{flex:1;display:flex;min-height:0;position:relative}
 #pp{width:210px;background:var(--pan);border-right:1px solid var(--line);overflow:auto;padding:12px 14px calc(20px + var(--sb)) max(14px,var(--sl));flex:none}
@@ -175,7 +175,7 @@ dialog p{color:var(--mut)}dialog .btn.sel{background:var(--blue);color:var(--on)
 .out{white-space:pre-wrap;user-select:text;-webkit-user-select:text;color:var(--ink);background:var(--hov);border-radius:12px;padding:14px;max-height:46vh;overflow:auto}
 #menu{position:fixed;z-index:50;background:var(--pan);border-radius:14px;box-shadow:0 8px 36px #0005,0 0 0 1px var(--line);padding:6px;min-width:230px;max-width:calc(100vw - 16px);max-height:80vh;overflow:auto}
 #menu button{display:flex;gap:12px;align-items:center;width:100%;min-height:44px;padding:0 12px;border-radius:9px;text-align:left}#menu button:hover{background:var(--hov)}#menu .dan{color:var(--red)}#menu hr{border:0;border-top:1px solid var(--line);margin:6px}
-#nd{display:grid;grid-template-columns:120px minmax(0,1fr);gap:26px;align-items:start}#nd .cv{margin-top:14px}#nd .row{gap:2px}
+#nd{display:grid;grid-template-columns:120px minmax(0,1fr);gap:26px;align-items:start}#nd .cv{margin-top:14px}#nd .row{gap:2px;align-items:center}#nd .row .btn{min-height:40px;padding:0 12px;font-size:14px;margin-right:4px}dialog label.cc{margin:0}
 #toast{position:fixed;left:50%;bottom:calc(120px + var(--sb));transform:translateX(-50%);background:#1c1b1a;color:#fff;border-radius:12px;padding:12px 18px;z-index:60;max-width:min(520px,calc(100vw - 32px));display:flex;gap:14px;align-items:center;box-shadow:0 6px 24px #0005}
 #toast button{color:#ffd58a;font-weight:700;min-height:32px}
 </style>
