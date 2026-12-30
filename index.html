@@ -185,10 +185,10 @@ dialog p{color:var(--mut)}dialog .btn.sel{background:var(--blue);color:var(--on)
 {const N=180,k=512/N,c=document.createElement("canvas");c.width=c.height=N;const x=c.getContext("2d"),I=x.createImageData(N,N);
 const H=(a,b)=>{let n=Math.imul(a,374761393)+Math.imul(b,668265263)|0;n=Math.imul(n^n>>>13,1274126177);return((n^n>>>16)>>>0)/4294967296},f=t=>t*t*(3-2*t);
 const V=(a,b)=>{const i=Math.floor(a),j=Math.floor(b),u=f(a-i),v=f(b-j);return(H(i,j)*(1-u)+H(i+1,j)*u)*(1-v)+(H(i,j+1)*(1-u)+H(i+1,j+1)*u)*v},G=(a,b)=>V(a/8,b/8)+.5*V(a/5,b/5);
-for(let j=0;j<N;j++)for(let i=0;i<N;i++){const a=i*k,b=j*k,g=(G(a+2,b+2)-G(a-2,b-2))*18+31,o=(j*N+i)*4;I.data[o]=g;I.data[o+1]=g-1;I.data[o+2]=g-2;I.data[o+3]=255}
+for(let j=0;j<N;j++)for(let i=0;i<N;i++){const a=i*k,b=j*k,g=(G(a+2,b+2)-G(a-2,b-2))*16+17,o=(j*N+i)*4;I.data[o]=g;I.data[o+1]=g-1;I.data[o+2]=g-2;I.data[o+3]=255}
 x.putImageData(I,0,0);x.scale(1/k,1/k);const L=(X,W,s,Y=0,Z=W)=>{const g=x.createLinearGradient(X,0,X+Z,Y);for(const[p,q]of s)g.addColorStop(p,q);x.fillStyle=g;x.fillRect(X,0,W,512)};
-L(0,512,[[.3,"#fff0"],[.55,"#ffffff1a"],[.8,"#fff0"]],180);L(0,92,[[0,"#00000080"],[.45,"#ffffff12"],[.72,"#0000"],[.82,"#00000061"],[.9,"#ffffff1a"],[1,"#fff0"]]);
-L(371,52,[[0,"#0000"],[.25,"#0009"],[.7,"#0009"],[1,"#0000"]]);L(384,26,[[0,"#5d5c5a"],[.3,"#a3a29f"],[.65,"#8e8d8a"],[1,"#525150"]]);x.fillStyle="#0003";for(let y=0;y<512;y+=6)x.fillRect(384,y,26,2);
+L(0,512,[[.3,"#fff0"],[.55,"#ffffff12"],[.8,"#fff0"]],180);L(0,92,[[0,"#00000080"],[.45,"#ffffff12"],[.72,"#0000"],[.82,"#00000061"],[.9,"#ffffff1a"],[1,"#fff0"]]);
+L(371,52,[[0,"#0000"],[.25,"#0009"],[.7,"#0009"],[1,"#0000"]]);L(384,26,[[0,"#7a111b"],[.3,"#d0303c"],[.65,"#b3202c"],[1,"#640c15"]]);for(let X=384;X<410;X+=6.5){x.fillStyle="#0000006b";x.fillRect(X+5,0,1.5,512);x.fillStyle="#ffffff1f";x.fillRect(X+1.5,0,1.5,512)}
 document.getElementById("ati").href=c.toDataURL("image/png")}
 </script>
 <script src="app.js"></script>
