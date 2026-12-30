@@ -1,5 +1,5 @@
 // Cache para funcionar sem ligação. Ao alterar ficheiros, muda o número da versão.
-const V="notas-1.0.2";
+const V="notas-1.0.3";
 const CORE=["./","index.html","app.js","app2.js","manifest.webmanifest","icon.svg"];
 const C="https://cdnjs.cloudflare.com/ajax/libs/";
 const LIBS=[C+"pdf.js/3.11.174/pdf.min.js",C+"pdf.js/3.11.174/pdf.worker.min.js",C+"pdf-lib/1.17.1/pdf-lib.min.js"];
