@@ -181,14 +181,14 @@ dialog p{color:var(--mut)}dialog .btn.sel{background:var(--blue);color:var(--on)
 <dialog id="dlg"></dialog><div id="menu" hidden></div><div id="toast" role="status" hidden></div>
 <input id="fpdf" type="file" accept="application/pdf,.pdf" hidden><input id="fimg" type="file" accept="image/*" hidden><input id="fbak" type="file" accept=".json,application/json" hidden>
 <script>
-/* ícone do ecrã principal: o iOS precisa de PNG, por isso é desenhado aqui */
-{const c=document.createElement("canvas");c.width=c.height=180;const x=c.getContext("2d");x.scale(180/512,180/512);x.fillStyle="#121211";x.fillRect(0,0,512,512);x.translate(256,256);x.rotate(-Math.PI/30);x.translate(-256,-256);
-for(const[f,d]of [["#4b4b49", "M152 70h217a30 30 0 0130 30v317a30 30 0 01-30 30h-217a30 30 0 01-30-30v-317a30 30 0 0130-30z"],
-["#93928e", "M148 66h219a30 30 0 0130 30v319a30 30 0 01-30 30h-219a30 30 0 01-30-30v-319a30 30 0 0130-30z"],
-["#b3202c", "M200 440h26v58l-13-11-13 11z"],
-["#2e3318", "M118 58h246a30 30 0 0130 30v324a30 30 0 01-30 30h-246a8 8 0 01-8-8v-368a8 8 0 018-8z"],
-["#1e210f", "M138 58h5v384h-5z"],
-["#101207", "M339 54h14v392h-14z"]]){x.fillStyle=f;x.fill(new Path2D(d))}
+/* ícone do ecrã principal (capa preta com textura): o iOS precisa de PNG, por isso é desenhado aqui */
+{const N=180,k=512/N,c=document.createElement("canvas");c.width=c.height=N;const x=c.getContext("2d"),I=x.createImageData(N,N);
+const H=(a,b)=>{let n=Math.imul(a,374761393)+Math.imul(b,668265263)|0;n=Math.imul(n^n>>>13,1274126177);return((n^n>>>16)>>>0)/4294967296},f=t=>t*t*(3-2*t);
+const V=(a,b)=>{const i=Math.floor(a),j=Math.floor(b),u=f(a-i),v=f(b-j);return(H(i,j)*(1-u)+H(i+1,j)*u)*(1-v)+(H(i,j+1)*(1-u)+H(i+1,j+1)*u)*v},G=(a,b)=>V(a/8,b/8)+.5*V(a/5,b/5);
+for(let j=0;j<N;j++)for(let i=0;i<N;i++){const a=i*k,b=j*k,g=(G(a+2,b+2)-G(a-2,b-2))*30+31,o=(j*N+i)*4;I.data[o]=g;I.data[o+1]=g-1;I.data[o+2]=g-2;I.data[o+3]=255}
+x.putImageData(I,0,0);x.scale(1/k,1/k);const L=(X,W,s,Y=0,Z=W)=>{const g=x.createLinearGradient(X,0,X+Z,Y);for(const[p,q]of s)g.addColorStop(p,q);x.fillStyle=g;x.fillRect(X,0,W,512)};
+L(0,512,[[.3,"#fff0"],[.55,"#ffffff1a"],[.8,"#fff0"]],180);L(0,92,[[0,"#00000080"],[.45,"#ffffff12"],[.72,"#0000"],[.82,"#00000099"],[.9,"#ffffff29"],[1,"#fff0"]]);
+L(366,66,[[0,"#0000"],[.25,"#0009"],[.7,"#0009"],[1,"#0000"]]);L(380,34,[[0,"#5d5c5a"],[.3,"#a3a29f"],[.65,"#8e8d8a"],[1,"#525150"]]);x.fillStyle="#0003";for(let y=0;y<512;y+=6)x.fillRect(380,y,34,2);
 document.getElementById("ati").href=c.toDataURL("image/png")}
 </script>
 <script src="app.js"></script>
