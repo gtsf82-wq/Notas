@@ -1,6 +1,6 @@
 'use strict';
 // Parte 1 de 2: armazenamento, biblioteca, editor. Continua em app2.js
-const VERSION='1.1.0';
+const VERSION='1.1.1';
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
