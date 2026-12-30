@@ -55,7 +55,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #lq{max-width:280px;border-radius:12px;background:var(--hov);border-color:transparent}
 #grid{flex:1;overflow:auto;padding:14px max(28px,var(--sr)) calc(40px + var(--sb)) 28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:34px 38px;align-content:start;-webkit-overflow-scrolling:touch}
 .bk{display:block;text-align:left;width:100%}
-.cv{--r:clamp(8px,1.4vw,13px);aspect-ratio:13/21;position:relative;display:block;margin-bottom:16px;container-type:inline-size}
+.cv{--r:clamp(8px,1.4vw,13px);aspect-ratio:var(--ar,13/21);position:relative;display:block;margin-bottom:16px;container-type:inline-size}
 .cv .pg{position:absolute;inset:1.2% -1.6% -.9% 3%;border-radius:4px var(--r) var(--r) 4px;background:repeating-linear-gradient(90deg,#e9e1cc 0 1px,#cfc5ab 1px 2px);box-shadow:3px 14px 22px -8px #0008}
 .cv .rb{position:absolute;left:7%;bottom:-17px;width:6.5%;height:36px;background:linear-gradient(90deg,#0003,#0000 30%,#0000 70%,#0003),var(--f);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
 .cv .cb{position:absolute;inset:0;border-radius:4px var(--r) var(--r) 4px;overflow:hidden;background:var(--grain),linear-gradient(112deg,#fff0 26%,#ffffff21 47%,#ffffff17 53%,#fff0 74%),radial-gradient(90% 45% at 60% 0,#ffffff1c,#fff0),var(--c);box-shadow:inset 0 0 0 1px #0003,inset -2px -2px 3px #0004,inset 1px 1px 1px #ffffff2e}
@@ -69,7 +69,8 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .bm strong{display:block;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bm small{font-size:14px;color:var(--mut);display:block}
 .bm .ib{margin:-6px -10px 0 0}
-.add{aspect-ratio:13/21;border-radius:4px 13px 13px 4px;border:2px dashed var(--mut);display:grid;place-content:center;justify-items:center;gap:8px;width:100%;color:var(--blue);font-weight:600}
+#grid>div:not(.empty){display:flex;flex-direction:column;justify-content:flex-end}#grid .bk .cv{width:var(--wd,100%)}
+.add{aspect-ratio:13/21;margin-bottom:68px;border-radius:4px 13px 13px 4px;border:2px dashed var(--mut);display:grid;place-content:center;justify-items:center;gap:8px;width:80%;color:var(--blue);font-weight:600}
 .add:hover{background:var(--hov)}
 .res{grid-column:1/-1;display:flex;flex-direction:column;gap:2px;text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);width:100%}
 .res:hover{background:var(--hov)}.res small{color:var(--mut);font-size:14px}.res mark{background:#ffe066;color:#14172b;border-radius:3px}
@@ -77,6 +78,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .empty .cv{width:min(210px,44vw);transform:rotate(-4deg);margin-bottom:34px}
 .empty h3{font-size:26px;font-weight:700;line-height:1.1}.empty p{color:var(--mut);max-width:44ch}
 .empty div{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+@media(min-width:820px) and (max-width:1180px){#imp .t{display:none}#lq{max-width:190px}#lh h2{font-size:28px}}
 @media(max-width:819px){
 #lib{display:flex;flex-direction:column}#main{flex:1;height:auto}
 #side{flex:none;padding:calc(12px + var(--st)) 0 12px;overflow:visible}
@@ -176,6 +178,7 @@ dialog p{color:var(--mut)}dialog .btn.sel{background:var(--blue);color:var(--on)
 #menu{position:fixed;z-index:50;background:var(--pan);border-radius:14px;box-shadow:0 8px 36px #0005,0 0 0 1px var(--line);padding:6px;min-width:230px;max-width:calc(100vw - 16px);max-height:80vh;overflow:auto}
 #menu button{display:flex;gap:12px;align-items:center;width:100%;min-height:44px;padding:0 12px;border-radius:9px;text-align:left}#menu button:hover{background:var(--hov)}#menu .dan{color:var(--red)}#menu hr{border:0;border-top:1px solid var(--line);margin:6px}
 #nd{display:grid;grid-template-columns:120px minmax(0,1fr);gap:26px;align-items:start}#nd .cv{margin-top:14px}#nd .row{gap:2px;align-items:center}#nd .row .btn{min-height:40px;padding:0 12px;font-size:14px;margin-right:4px}dialog label.cc{margin:0}
+.szs{display:grid;grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:6px}.szs button{display:grid;justify-items:center;align-content:end;gap:3px;min-height:104px;padding:8px 2px;border-radius:12px;font-size:14px;font-weight:600}.szs button i{border:2px solid currentColor;border-radius:2px 5px 5px 2px;margin-bottom:4px}.szs small{font-size:13px;font-weight:400;color:var(--mut);white-space:nowrap}.szs .on{background:var(--hov);box-shadow:inset 0 0 0 2px var(--blue)}
 #toast{position:fixed;left:50%;bottom:calc(120px + var(--sb));transform:translateX(-50%);background:#1c1b1a;color:#fff;border-radius:12px;padding:12px 18px;z-index:60;max-width:min(520px,calc(100vw - 32px));display:flex;gap:14px;align-items:center;box-shadow:0 6px 24px #0005}
 #toast button{color:#ffd58a;font-weight:700;min-height:32px}
 </style>
