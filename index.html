@@ -32,7 +32,8 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .btn.pri{background:var(--blue);color:var(--on)}.btn.dan{color:var(--red)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<style>:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 -.16'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}</style>
+<style>/* textura de pele: sombras e luzes */
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.42' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeDiffuseLighting surfaceScale='.7' diffuseConstant='1' lighting-color='%23fff'%3E%3CfeDistantLight azimuth='235' elevation='52'/%3E%3C/feDiffuseLighting%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.1 0 0 0 .865'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url%28%23n%29'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.42' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeDiffuseLighting surfaceScale='.7' diffuseConstant='1' lighting-color='%23fff'%3E%3CfeDistantLight azimuth='235' elevation='52'/%3E%3C/feDiffuseLighting%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 .45 0 0 0 -.355'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url%28%23n%29'/%3E%3C/svg%3E")}</style>
 </head>
 <body>
 
@@ -56,12 +57,12 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .bk{display:block;text-align:left;width:100%}
 .cv{--r:clamp(8px,1.4vw,13px);aspect-ratio:13/21;position:relative;display:block;margin-bottom:16px;container-type:inline-size}
 .cv .pg{position:absolute;inset:1.2% -1.6% -.9% 3%;border-radius:4px var(--r) var(--r) 4px;background:repeating-linear-gradient(90deg,#e9e1cc 0 1px,#cfc5ab 1px 2px);box-shadow:3px 14px 22px -8px #0008}
-.cv .rb{position:absolute;left:34%;bottom:-15px;width:7%;height:34px;background:linear-gradient(90deg,#0003,#0000 35%,#fff3 60%,#0002),var(--f);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
-.cv .cb{position:absolute;inset:0;border-radius:4px var(--r) var(--r) 4px;overflow:hidden;background:var(--grain),linear-gradient(100deg,#fff0 30%,#ffffff1f 52%,#fff0 75%),var(--c);box-shadow:inset 0 0 0 1px #0003,inset -2px -2px 3px #0004,inset 1px 1px 1px #ffffff2e}
-.cv .cb::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0004 0,#fff2 3%,#0000 6%,#0003 9.5%,#ffffff1c 10.8%,#0000 13%)}
-.cv .el{position:absolute;right:11%;top:-.4%;bottom:-.4%;width:5%;background:repeating-linear-gradient(0deg,#0000 0 2px,#0002 2px 3px),linear-gradient(90deg,#0005,#ffffff2b 30%,#ffffff12 65%,#0005),var(--e);border-radius:1px;box-shadow:2px 0 4px #0006,-1px 0 1px #0005}
-.cv em{position:absolute;left:18%;right:22%;bottom:7%;font-style:normal;font-weight:600;font-size:clamp(12px,9.2cqw,26px);line-height:1.18;color:var(--t);text-shadow:0 1px 0 #0003;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;text-align:left}
-.cv.pdf img{position:absolute;left:17%;top:8%;width:66%;height:55%;object-fit:cover;object-position:top;background:#fff;border-radius:2px;box-shadow:0 1px 3px #0006}
+.cv .rb{position:absolute;left:38%;bottom:-17px;width:6.5%;height:36px;background:linear-gradient(90deg,#0003,#0000 30%,#0000 70%,#0003),var(--f);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+.cv .cb{position:absolute;inset:0;border-radius:4px var(--r) var(--r) 4px;overflow:hidden;background:var(--grain),linear-gradient(108deg,#fff0 30%,#ffffff14 55%,#fff0 80%),var(--c);box-shadow:inset 0 0 0 1px #0003,inset -2px -2px 3px #0004,inset 1px 1px 1px #ffffff2e}
+.cv .cb::before{content:"";position:absolute;inset:0 auto 0 0;width:19%;background:linear-gradient(90deg,#0007 0,#ffffff14 45%,#0000 70%,#0006 82%,#ffffff1f 90%,#fff0)}
+.cv .el{position:absolute;right:17%;top:-.3%;bottom:-.3%;width:5.4%;background:linear-gradient(90deg,#0000 74%,#0005 78%) 0 0/25% 100%,linear-gradient(90deg,#0004,#0000 28%,#0000 68%,#0005),var(--f);box-shadow:0 0 4px 1px #0008}
+.cv em{position:absolute;left:24%;right:26%;bottom:7%;font-style:normal;font-weight:600;font-size:clamp(12px,9.2cqw,26px);line-height:1.18;color:var(--t);text-shadow:0 1px 0 #0003;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;text-align:left}
+.cv.pdf img{position:absolute;left:23%;top:8%;width:52%;height:46%;object-fit:cover;object-position:top;background:#fff;border-radius:2px;box-shadow:0 1px 3px #0006}
 .bk:hover .cb,.bk:focus-visible .cb{filter:brightness(1.08)}
 .bm{display:flex;align-items:flex-start;margin-top:8px}
 .bm button:first-child{flex:1;text-align:left}
@@ -131,7 +132,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #sheets.cont{gap:1px}
 .sh{position:relative;width:calc(var(--z)*var(--w)*1px);height:calc(var(--z)*var(--h)*1px);--rr:calc(var(--z)*26px);--cw:9px;background:#fff;border-radius:3px var(--rr) var(--rr) 3px;flex:none;box-shadow:1px 1px 0 #e9e1cc,2px 2px 0 #b9ae95,3px 3px 0 #efe8d6,4px 4px 0 #b9ae95,0 0 0 var(--cw) var(--cov,#1c1b1a),0 10px 26px 6px #0006}
 .sh::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(90deg,#3a2c1026,#3a2c100d 2.2%,#0000 6%)}
-.sh .rib{position:absolute;right:9%;top:calc(var(--cw)*-1);width:max(13px,calc(var(--z)*24px));height:calc(var(--z)*150px + var(--cw));background:linear-gradient(90deg,#0004,#0000 30%,#ffffff40 55%,#0003),var(--rc);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 9px),0 100%);z-index:2;padding:0}
+.sh .rib{position:absolute;right:9%;top:calc(var(--cw)*-1);width:max(13px,calc(var(--z)*24px));height:calc(var(--z)*150px + var(--cw));background:linear-gradient(90deg,#0003,#0000 25%,#0000 75%,#0003),var(--rc);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 9px),0 100%);z-index:2;padding:0}
 .cont .sh{border-radius:0;box-shadow:0 0 0 1px #cfc5ab}.cont .sh .rib{top:0}
 .sh>canvas{border-radius:inherit;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #desk[data-t=pen] .sh,#desk[data-t=hl] .sh,#desk[data-t=shape] .sh,#desk[data-t=lasso] .sh,#desk[data-t=era] .sh,#desk[data-t=laser] .sh{cursor:crosshair}#desk[data-t=hand]{cursor:grab}#desk[data-t=text] .sh{cursor:text}
