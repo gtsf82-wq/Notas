@@ -188,7 +188,7 @@ const V=(a,b)=>{const i=Math.floor(a),j=Math.floor(b),u=f(a-i),v=f(b-j);return(H
 for(let j=0;j<N;j++)for(let i=0;i<N;i++){const a=i*k,b=j*k,g=(G(a+2,b+2)-G(a-2,b-2))*16+17,o=(j*N+i)*4;I.data[o]=g;I.data[o+1]=g-1;I.data[o+2]=g-2;I.data[o+3]=255}
 x.putImageData(I,0,0);x.scale(1/k,1/k);const L=(X,W,s,Y=0,Z=W)=>{const g=x.createLinearGradient(X,0,X+Z,Y);for(const[p,q]of s)g.addColorStop(p,q);x.fillStyle=g;x.fillRect(X,0,W,512)};
 L(0,512,[[.3,"#fff0"],[.55,"#ffffff12"],[.8,"#fff0"]],180);L(0,92,[[0,"#00000080"],[.45,"#ffffff12"],[.72,"#0000"],[.82,"#00000061"],[.9,"#ffffff1a"],[1,"#fff0"]]);
-L(371,52,[[0,"#0000"],[.25,"#0009"],[.7,"#0009"],[1,"#0000"]]);L(384,26,[[0,"#7a111b"],[.3,"#d0303c"],[.65,"#b3202c"],[1,"#640c15"]]);for(let X=384;X<410;X+=6.5){x.fillStyle="#0000006b";x.fillRect(X+5,0,1.5,512);x.fillStyle="#ffffff1f";x.fillRect(X+1.5,0,1.5,512)}
+L(371,52,[[0,"#0000"],[.25,"#0009"],[.7,"#0009"],[1,"#0000"]]);L(384,26,[[0,"#7d1f27"],[.3,"#9e2a33"],[.65,"#97272f"],[1,"#731c23"]]);for(let X=384;X<410;X+=6.5){x.fillStyle="#00000047";x.fillRect(X+5,0,1.5,512);x.fillStyle="#ffffff08";x.fillRect(X+1.5,0,1.5,512)}
 document.getElementById("ati").href=c.toDataURL("image/png")}
 </script>
 <script src="app.js"></script>
